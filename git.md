@@ -47,7 +47,7 @@ Diff:
 
 rebase:
 - Move my PR:
-   - git rebase --onto origin/[release] [main]
+   - git rebase --onto origin/[new_base] [old_base]
       - -i to pick which commits I want to pull in, useful if I've merged in someone else's that's then fallen off
 
 Merging:

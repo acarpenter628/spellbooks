@@ -26,7 +26,7 @@ View current setting:
 Replace last occurance of a string in the line:
 - :s/.*\zsTEXT_TO_FIND/TEXT_TO_REPLACE
 - To convert to a markdown list:
-   - s/.*\zs   /- /
+   - :s/.*\zs   /- /
 
 Todo learn/fix:
 - Block select:
@@ -49,15 +49,14 @@ Todo learn/fix:
    - undo tree?  seems kinda useless without a plugin
 - Is there like a history view of where I've jumped to and from?
    - <leader>sj
-- Remap ctrl pgup/down for tabs.  maybe Ctrl ,. 
-   - :tabn :tabN
-- Fix capital K
-   - I guess this is because of the treesitter main/master branch
 - Quickfix list:
    - Example:  
       - Use telescope for a list of imports or something
       - :cdo to rename them all
-- made J/K into 5j and 5k, set gj and gk to J and K
+- Ctrl X in insert mode
+   - Ctrl F for path completion
+   - :h ins-completion
+- Spellcheck?  :setlocal spell spelllang=en_us
 
 
 misc:
@@ -87,10 +86,10 @@ neotree:
 - t for open in new tab
 
 paste in command/insert mode:
-Ctrl+r [register]
-   " for unnamed
-   / last search
-Ctrl+v mapped to Ctrl+r"
+- Ctrl+r [register]
+   - " for unnamed
+   - / last search
+- Ctrl+v mapped to Ctrl+r"
 
 
 tabs
